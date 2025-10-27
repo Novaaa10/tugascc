@@ -1,0 +1,6 @@
+vendor/ 
+minio_data/ 
+.env 
+node_modules/ 
+*.log 
+.DS_Store 
